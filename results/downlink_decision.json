@@ -1,0 +1,10 @@
+{
+  "rule": "discard tile if predicted cloud fraction >= 0.6",
+  "test_tiles": 500,
+  "tiles_downlinked": 379,
+  "tiles_discarded": 121,
+  "raw_MB_without_screening": 1048.576,
+  "raw_MB_with_screening": 794.820608,
+  "discarded_tiles_that_were_truly_cloudy": 107,
+  "usable_tiles_wrongly_discarded": 14
+}

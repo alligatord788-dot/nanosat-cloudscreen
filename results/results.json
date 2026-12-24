@@ -1,0 +1,36 @@
+{
+  "models": {
+    "fp32": {
+      "size_mb": 26.498221,
+      "cpu_ms_per_tile": 69.8799499659799,
+      "iou_clear": 0.8529795334299526,
+      "iou_thick_cloud": 0.796814303682565,
+      "iou_thin_cloud": 0.40474540444543333,
+      "iou_cloud_shadow": 0.5421875965025278,
+      "miou": 0.6491817095151198,
+      "pixel_accuracy": 0.8634099960327148,
+      "cloud_recall": 0.849536176229783,
+      "cloud_precision": 0.8990227503555881
+    },
+    "int8": {
+      "size_mb": 7.046528,
+      "cpu_ms_per_tile": 48.18964999867603,
+      "iou_clear": 0.8316921053928241,
+      "iou_thick_cloud": 0.7822979215381971,
+      "iou_thin_cloud": 0.39536965999548496,
+      "iou_cloud_shadow": 0.5207045820411057,
+      "miou": 0.632516067241903,
+      "pixel_accuracy": 0.851737060546875,
+      "cloud_recall": 0.8375799252036078,
+      "cloud_precision": 0.8883945756768613
+    }
+  },
+  "info": {
+    "test_tiles": 500,
+    "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "gpu": "NVIDIA GeForce RTX 2050",
+    "onnxruntime": "1.32.0",
+    "torch": "2.14.1+cu126",
+    "gpu_fp32_ms_per_tile": 21.20974997524172
+  }
+}
