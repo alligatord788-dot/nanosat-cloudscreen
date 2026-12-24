@@ -51,14 +51,18 @@ class CloudTiles(Dataset):
     """
 
     def __init__(self, data_dir, split, crop=256, train=False):
-        self.images, self.labels, self.ok = load_split(data_dir, split)
-        self.crop = crop
-        self.train = train
+        self.data_dir, self.split = data_dir, split
+        _, _, self.ok = load_split(data_dir, split)
+        self.images = self.labels = None   # opened lazily in each worker:
+        self.crop = crop                   # memory maps can't be passed to
+        self.train = train                 # worker processes on Windows
 
     def __len__(self):
         return len(self.ok)
 
     def __getitem__(self, k):
+        if self.images is None:
+            self.images, self.labels, _ = load_split(self.data_dir, self.split)
         i = self.ok[k]
         x = normalise(np.asarray(self.images[i]))
         y = np.asarray(self.labels[i]).astype(np.int64)
