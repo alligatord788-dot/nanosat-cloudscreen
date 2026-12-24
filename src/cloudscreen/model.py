@@ -28,7 +28,7 @@ def build_model(pretrained_init=PRETRAINED_INIT):
         state = torch.load(pretrained_init, map_location="cpu", weights_only=True)
         model.load_state_dict(state)
         print(f"initialised from {pretrained_init}")
-    else:
+    elif pretrained_init is not None:
         print("no pretrained init found, starting from random weights")
     return model
 
