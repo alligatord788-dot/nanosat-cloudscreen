@@ -1,0 +1,13 @@
+# data and training artefacts stay local
+data/
+checkpoints/
+weights/
+models/*.onnx
+results/*.npy
+*.pth
+
+# python
+__pycache__/
+*.egg-info/
+.venv/
+.ipynb_checkpoints/

@@ -1,0 +1,15 @@
+# PyTorch with CUDA: install first from the PyTorch index, e.g.
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+segmentation-models-pytorch
+timm
+onnx
+onnxscript
+onnxruntime
+tacoreader
+rasterio
+numpy
+pandas
+matplotlib
+tqdm
+huggingface_hub
+safetensors
